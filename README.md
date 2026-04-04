@@ -39,7 +39,7 @@ The dataset captures customer session activity on the e-commerce platform.
 
 ---
 
-## 🔧 Project Tasks
+## Project Tasks
 
 ### Task 1 — Data Cleaning
 
