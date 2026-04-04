@@ -102,7 +102,7 @@ Output (purchase probability)
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 1. Clone/download the project files
 2. Install dependencies:
