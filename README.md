@@ -1,4 +1,4 @@
-# 🛒 Customer Purchase Prediction — RetailTech Solutions
+# Customer Purchase Prediction — RetailTech Solutions
 
 A machine learning project built for **RetailTech Solutions**, a fast-growing international e-commerce platform operating in 20+ countries. The goal is to predict which customers are most likely to make a purchase based on their browsing session behavior, enabling the marketing team to personalize outreach and improve conversion rates.
 
