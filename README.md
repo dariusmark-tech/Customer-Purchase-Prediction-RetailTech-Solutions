@@ -17,7 +17,7 @@ A machine learning project built for **RetailTech Solutions**, a fast-growing in
 
 ---
 
-## 📊 Dataset Overview
+## Dataset Overview
 
 The dataset captures customer session activity on the e-commerce platform.
 
